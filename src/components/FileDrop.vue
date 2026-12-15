@@ -12,7 +12,7 @@ interface ImportedFile {
 }
 
 // 支持的发票/凭证文件类型
-const ACCEPTED_EXTENSIONS = ['pdf', 'ofd', 'jpg', 'jpeg', 'png', 'webp', 'bmp']
+const ACCEPTED_EXTENSIONS = ['pdf']
 const MAX_SIZE = 20 * 1024 * 1024 // 单个文件上限 20MB
 
 const emit = defineEmits<{
